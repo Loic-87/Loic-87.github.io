@@ -21,9 +21,9 @@ function Home() {
   return (
     <>
       <Hero />
-      <About />
       <Skills />
       <Projects />
+      <About />
       <Timeline />
       <Hobbies />
       <Contact />

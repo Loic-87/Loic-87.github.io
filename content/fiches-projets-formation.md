@@ -66,7 +66,7 @@
 
 **Compétences développées** : Architecture back-end (routes/contrôleurs/modèles), sécurisation d'une API (hash des mots de passe, tokens, en-têtes HTTP, rate limiting), optimisation d'images côté serveur dans une démarche d'éco-conception.
 
-**Résultats et impact** : API avec 8 routes sécurisées ; images automatiquement compressées et converties en WebP.
+**Résultats et impact** : API de 9 routes, dont 4 protégées par authentification JWT ; images automatiquement compressées et converties en WebP.
 
 **Perspectives d'amélioration** : Tests automatisés (Jest/Supertest), pagination de la liste des livres.
 

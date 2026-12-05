@@ -7,15 +7,15 @@ import { FaMotorcycle } from 'react-icons/fa'
 const PITCH = [
   {
     label: 'Qui je suis',
-    text: "Loïc Le Faucheur, développeur full-stack junior. Solide en front-end, encore en train de construire mes bases back-end. Je code, je joue, je roule, pas forcément dans cet ordre.",
+    text: "Loïc Le Faucheur, développeur web junior. Solide en front-end, encore en train de construire mes bases back-end. Je code, je joue, je roule, pas forcément dans cet ordre.",
   },
   {
     label: 'Mon parcours',
-    text: "J'ai passé plusieurs années en usine, dans des secteurs différents. Pour des raisons personnelles, j'ai dû repenser mon avenir pro. L'informatique et le jeu vidéo, ça a toujours été mon truc, donc je me suis lancé dans une formation de dev pour en faire mon métier.",
+    text: "J'ai passé plusieurs années en usine, dans des secteurs différents. Pour des raisons personnelles, j'ai dû repenser mon avenir professionnel. L'informatique et le jeu vidéo, ça m'a toujours passionné, donc je me suis lancé dans une formation de développeur web pour en faire mon métier.",
   },
   {
     label: 'Ma stack',
-    text: "React et Vite en front, la plupart du temps. Côté back, je débute avec Node.js, Express et MongoDB : j'ai sécurisé une API (JWT, hash des mots de passe, images optimisées) sur Mon Vieux Grimoire. Kasa reste mon projet React le plus abouti : composants réutilisables, hooks perso, couche service découplée.",
+    text: "React et Vite en front, la plupart du temps. Côté back, je débute avec Node.js, Express et MongoDB : j'ai sécurisé une API (JWT, hash des mots de passe, images optimisées) sur Mon Vieux Grimoire. Kasa reste mon projet React le plus abouti : composants réutilisables, hooks personnalisés, couche service découplée.",
   },
   {
     label: 'Ce qui me représente le mieux',
@@ -23,11 +23,11 @@ const PITCH = [
   },
   {
     label: 'Ma façon de travailler',
-    text: "Je bosse mieux seul, à mon rythme, sans me disperser, même si j'ai déjà fait de l'équipe (Cave à Vin, le jeu de rôle Broken Sunshine). Un truc revient sur mes projets perso : je rethème toujours plutôt que de copier un exemple à l'identique, un démineur devient un antivirus, un Leboncoin devient dédié à la moto.",
+    text: "Je travaille aussi bien en équipe qu'en autonomie : entraide avec les autres stagiaires du GRETA sur les projets OpenClassrooms, et conception à trois du jeu de rôle Broken Sunshine (personnages, début de l'histoire, validation de la map), actuellement en pause. Une constante se retrouve dans mes projets personnels : je rethème toujours plutôt que de copier un exemple à l'identique, un démineur devient un antivirus, un Leboncoin devient dédié à la moto.",
   },
   {
     label: 'Ce que je vise',
-    text: "Un poste de développeur full-stack, idéalement dans le jeu vidéo ou la moto, mais je reste ouvert. L'objectif : monter en compétence côté back-end, au contact de devs plus expérimentés.",
+    text: "Une alternance pour passer au niveau supérieur côté back-end : API, bases de données, sécurité. Mes bases front sont là, je veux les compléter au contact d'une équipe, de préférence dans le jeu vidéo ou la cybersécurité.",
   },
 ]
 
@@ -39,7 +39,7 @@ function About() {
       glow={<SectionGlow color="primary" position="left" />}
     >
       <SectionIconDecor icon={FaMotorcycle} position="mid-left" rotate={-15} />
-      <SectionHeading number="01" title="À propos" />
+      <SectionHeading number="03" title="À propos" />
 
       <div className="flex flex-col gap-8">
         {PITCH.map((part) => (

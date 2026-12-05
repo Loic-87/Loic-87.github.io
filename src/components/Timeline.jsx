@@ -29,7 +29,7 @@ const STEPS = [
   {
     period: 'Décembre 2026',
     title: 'Fin de formation',
-    text: 'Soutenance de ce portfolio, et recherche d’un poste de développeur full-stack.',
+    text: 'Soutenance de ce portfolio, et recherche d’un poste de développeur web.',
   },
 ]
 

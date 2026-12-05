@@ -2,6 +2,9 @@ import { motion } from 'framer-motion'
 import { FaMotorcycle, FaGamepad } from 'react-icons/fa'
 import { FiCode } from 'react-icons/fi'
 import SectionIconDecor from './SectionIconDecor'
+import TechTag from './TechTag'
+
+const KEY_SKILLS = ['React', 'JavaScript (ES6+)', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB']
 
 function Hero() {
   return (
@@ -32,13 +35,24 @@ function Hero() {
         transition={{ duration: 0.6, delay: 0.1 }}
         className="relative max-w-xl text-lg text-text-muted"
       >
-        Développeur Full-Stack Junior, passionné de code, de gaming et de
+        Développeur Web Junior, passionné de code, de gaming et de
         moto.
       </motion.p>
-      <motion.div
+      <motion.ul
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
+        aria-label="Compétences principales"
+        className="relative flex max-w-2xl flex-wrap justify-center gap-2"
+      >
+        {KEY_SKILLS.map((skill) => (
+          <TechTag key={skill}>{skill}</TechTag>
+        ))}
+      </motion.ul>
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, delay: 0.3 }}
         className="relative flex gap-4"
       >
         <motion.a

@@ -3,9 +3,9 @@ import { AnimatePresence, motion } from 'framer-motion'
 
 const LINKS = [
   { href: '/#accueil', label: 'Accueil' },
-  { href: '/#apropos', label: 'À propos' },
   { href: '/#competences', label: 'Compétences' },
   { href: '/#projets', label: 'Projets' },
+  { href: '/#apropos', label: 'À propos' },
   { href: '/#parcours', label: 'Parcours' },
   { href: '/#contact', label: 'Contact' },
 ]

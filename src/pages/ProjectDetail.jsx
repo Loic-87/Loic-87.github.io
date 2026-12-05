@@ -5,7 +5,7 @@ import { getProjectBySlug, getDemoLabels } from '../data/projects'
 import TechTag from '../components/TechTag'
 import CategoryBadge from '../components/CategoryBadge'
 
-const DEFAULT_TITLE = 'Loïc Le Faucheur · Développeur Full-Stack Junior React'
+const DEFAULT_TITLE = 'Loïc Le Faucheur · Développeur Web Junior (React & Node.js)'
 
 const FICHE_SECTIONS = [
   { key: 'contexte', label: 'Contexte' },
@@ -68,7 +68,7 @@ function ProjectDetail() {
       {project.image && (
         <img
           src={project.image}
-          alt={`Capture d'écran du projet ${project.title}`}
+          alt={project.imageAlt ?? `Capture d'écran du projet ${project.title}`}
           className="mt-8 w-full rounded-xl border border-white/10"
         />
       )}

@@ -27,14 +27,17 @@ function Hobbies() {
 
         <p className="mt-3 text-sm text-text-muted">
           Avec deux amis, je travaille par intermittence sur Broken Sunshine,
-          un RPG au tour par tour pensé pour Unity. Mon rôle : l'équilibrage,
-          construire les courbes de progression des personnages et valider
-          mathématiquement que les écarts entre eux restent cohérents, plutôt
-          que de les régler à l'instinct.
+          un RPG au tour par tour pensé pour Unity. Nous avons construit à trois
+          l'équilibrage : les courbes de progression des personnages, validées
+          mathématiquement pour que les écarts entre eux restent cohérents,
+          plutôt que réglées à l'instinct. De mon côté, j'ai défini l'apparence
+          des personnages, et nous avons construit ensemble le début de
+          l'histoire et validé la map. La suite pour moi : la mise en place des
+          mouvements d'attaque.
         </p>
 
         <ul className="mt-4 flex flex-wrap gap-2">
-          {['Game Design', 'Équilibrage', 'Narration', 'Unity (à venir)'].map(
+          {['Game Design', 'Équilibrage', 'Personnages', 'Narration', 'Unity (à venir)'].map(
             (tag) => (
               <TechTag key={tag}>{tag}</TechTag>
             ),

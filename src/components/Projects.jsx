@@ -25,7 +25,7 @@ function Projects() {
       glow={<SectionGlow color="primary" position="left" />}
     >
       <SectionIconDecor icon={FaGamepad} position="top-left" rotate={-10} />
-      <SectionHeading number="03" title="Projets" />
+      <SectionHeading number="02" title="Projets" />
 
       <div className="mb-8 flex gap-6 border-b border-white/10 font-mono text-sm">
         {FILTERS.map((filter) => (

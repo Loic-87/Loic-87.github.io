@@ -5,6 +5,7 @@ import kasaImage from '../assets/projects/kasa.jpg'
 import quarantixImage from '../assets/projects/quarantix.jpg'
 import comptoirMotoImage from '../assets/projects/comptoir-de-la-moto.jpg'
 import pixelbikerImage from '../assets/projects/pixelbiker.jpg'
+import grimoireImage from '../assets/projects/mon-vieux-grimoire.jpg'
 import stratigonImage from '../assets/projects/stratigon.jpg'
 
 export const projects = [
@@ -82,6 +83,8 @@ export const projects = [
     stack: ['Node.js', 'Express', 'MongoDB'],
     blurb: 'API REST sécurisée pour un site de notation de livres.',
     repo: 'https://github.com/Loic-87/Mon-vieux-grimoire_Mon-projet',
+    image: grimoireImage,
+    imageAlt: "Schéma des routes de l'API Mon Vieux Grimoire et des mesures de sécurité mises en place",
     contexte:
       'API back-end pour un site de notation de livres, consommée par un front React fourni par OpenClassrooms.',
     objectifs:
@@ -91,7 +94,7 @@ export const projects = [
     competences:
       "Architecture back-end (routes, contrôleurs, modèles), sécurisation d'une API (hash des mots de passe, tokens, en-têtes HTTP, rate limiting), optimisation d'images côté serveur pour l'éco-conception.",
     resultats:
-      'Une API avec 8 routes sécurisées. Les images sont automatiquement compressées et converties en WebP.',
+      'Une API de 9 routes, dont 4 protégées par authentification JWT. Les images sont automatiquement compressées et converties en WebP.',
     perspectives: 'Tests automatisés (Jest/Supertest), pagination de la liste des livres.',
   },
   {

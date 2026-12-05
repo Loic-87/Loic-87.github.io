@@ -18,11 +18,11 @@ const SOFT_SKILLS = [
   },
   {
     title: 'Curiosité',
-    text: "Chaque projet est l'occasion d'aller un cran plus loin : une API à sécuriser, une logique de jeu découplée de l'UI, une architecture à repenser. J'apprends mieux en bricolant qu'en lisant la doc en entier avant de commencer.",
+    text: "Chaque projet est l'occasion d'aller un cran plus loin : une API à sécuriser, une logique de jeu découplée de l'UI, une architecture à repenser. J'apprends mieux en construisant et en testant qu'en lisant toute la doc avant de commencer.",
   },
   {
     title: 'Autonomie',
-    text: 'Je gère mes projets de bout en bout, à mon rythme, sans me perdre.',
+    text: 'Je mène mes projets personnels de bout en bout : conception, développement et mise en ligne.',
   },
 ]
 
@@ -34,7 +34,7 @@ function Skills() {
       glow={<SectionGlow color="accent" position="right" />}
     >
       <SectionIconDecor icon={FiCode} position="top-right" rotate={12} />
-      <SectionHeading number="02" title="Compétences" />
+      <SectionHeading number="01" title="Compétences" />
 
       {/* Stack technique */}
       <div className="flex flex-col gap-8">
