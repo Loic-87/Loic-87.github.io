@@ -28,8 +28,8 @@ const STEPS = [
   },
   {
     period: 'Décembre 2026',
-    title: 'Fin de formation',
-    text: 'Soutenance de ce portfolio, et recherche d’un poste de développeur web.',
+    title: 'Fin de formation et recherche d’alternance',
+    text: 'Examens du titre professionnel passés avec le GRETA. Soutenance de ce portfolio, et recherche d’une alternance pour améliorer mes compétences, ou d’un poste de développeur web.',
   },
 ]
 
@@ -44,7 +44,7 @@ function Timeline() {
       <SectionHeading number="04" title="Parcours" />
 
       <ol className="border-l border-white/10 pl-6">
-        {STEPS.map((step, index) => (
+        {[...STEPS].reverse().map((step, index) => (
           <motion.li
             key={step.title}
             initial={{ opacity: 0, x: -16 }}
