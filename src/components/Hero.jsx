@@ -4,7 +4,7 @@ import { FiCode } from 'react-icons/fi'
 import SectionIconDecor from './SectionIconDecor'
 import TechTag from './TechTag'
 
-const KEY_SKILLS = ['React', 'JavaScript (ES6+)', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB']
+const KEY_SKILLS = ['React', 'JavaScript (ES6+)', 'Node.js', 'Express', 'MongoDB']
 
 function Hero() {
   return (
