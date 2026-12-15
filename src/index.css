@@ -20,3 +20,9 @@ body {
   color: var(--color-text);
   font-family: var(--font-sans);
 }
+
+/* Navigation au clavier : un contour bien visible sur tout élément focalisé */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}

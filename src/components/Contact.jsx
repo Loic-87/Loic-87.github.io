@@ -79,7 +79,7 @@ function Contact() {
             required
             value={formData.name}
             onChange={handleChange}
-            className="rounded-lg border border-white/10 bg-bg-elevated px-4 py-2.5 text-text outline-none focus:border-primary"
+            className="rounded-lg border border-white/10 bg-bg-elevated px-4 py-2.5 text-text focus:border-primary"
           />
         </div>
 
@@ -94,7 +94,7 @@ function Contact() {
             required
             value={formData.email}
             onChange={handleChange}
-            className="rounded-lg border border-white/10 bg-bg-elevated px-4 py-2.5 text-text outline-none focus:border-primary"
+            className="rounded-lg border border-white/10 bg-bg-elevated px-4 py-2.5 text-text focus:border-primary"
           />
         </div>
 
@@ -109,7 +109,7 @@ function Contact() {
             required
             value={formData.message}
             onChange={handleChange}
-            className="rounded-lg border border-white/10 bg-bg-elevated px-4 py-2.5 text-text outline-none focus:border-primary"
+            className="rounded-lg border border-white/10 bg-bg-elevated px-4 py-2.5 text-text focus:border-primary"
           />
         </div>
 
