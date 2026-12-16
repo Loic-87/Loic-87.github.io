@@ -146,8 +146,7 @@ export const projects = [
     category: 'Personnel',
     stack: ['React', 'Vite'],
     blurb: 'Démineur réhabillé en antivirus, jouable au clic comme au tactile.',
-    repo: null,
-    noRepoReason: 'Code privé',
+    repo: 'https://github.com/Loic-87/Quarantix',
     demo: 'https://quarantix.netlify.app/',
     image: quarantixImage,
     contexte:
@@ -190,8 +189,7 @@ export const projects = [
     category: 'Personnel',
     stack: ['JavaScript', 'Three.js', 'WebRTC', 'Node.js'],
     blurb: 'Jeu d’arcade de motos laser : vue 3D, IA, multijoueur en ligne et classement.',
-    repo: null,
-    noRepoReason: 'Code privé',
+    repo: 'https://github.com/Loic-87/Pixelbiker',
     demo: 'https://pixelbiker.netlify.app/',
     image: pixelbikerImage,
     contexte:
@@ -213,8 +211,7 @@ export const projects = [
     category: 'Personnel',
     stack: ['JavaScript', 'Canvas 2D', 'CSS3'],
     blurb: 'Tower defense néon en JavaScript pur, jouable directement dans le navigateur, sur PC comme sur mobile.',
-    repo: null,
-    noRepoReason: 'Code privé',
+    repo: 'https://github.com/Loic-87/Stratigon',
     demo: 'https://stratigon.netlify.app/',
     image: stratigonImage,
     contexte:
