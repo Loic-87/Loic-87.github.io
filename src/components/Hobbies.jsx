@@ -2,6 +2,7 @@ import FadeInSection from './FadeInSection'
 import SectionHeading from './SectionHeading'
 import SectionGlow from './SectionGlow'
 import SectionIconDecor from './SectionIconDecor'
+import logoBrokenSunshine from '../assets/broken-sunshine-logo.webp'
 import TechTag from './TechTag'
 import { FaGamepad } from 'react-icons/fa'
 
@@ -25,16 +26,31 @@ function Hobbies() {
           </span>
         </div>
 
-        <p className="mt-3 text-sm text-text-muted">
-          Avec deux amis, je travaille par intermittence sur Broken Sunshine,
-          un RPG au tour par tour pensé pour Unity. Nous avons construit à trois
-          l'équilibrage : les courbes de progression des personnages, validées
-          mathématiquement pour que les écarts entre eux restent cohérents,
-          plutôt que réglées à l'instinct. De mon côté, j'ai défini l'apparence
-          des personnages, et nous avons construit ensemble le début de
-          l'histoire et validé la map. La suite pour moi : la mise en place des
-          mouvements d'attaque.
-        </p>
+        <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-start">
+          <figure className="shrink-0">
+            <img
+              src={logoBrokenSunshine}
+              alt="Logo de Broken Sunshine : un soleil fissuré au centre d'un cadre de métal sombre, en pixel art"
+              width="640"
+              height="640"
+              loading="lazy"
+              className="h-28 w-28 rounded-lg border border-white/10"
+            />
+            <figcaption className="mt-1 text-xs text-text-muted">
+              Logo créé avec Gemini
+            </figcaption>
+          </figure>
+          <p className="text-sm text-text-muted">
+            Avec deux amis, je travaille par intermittence sur Broken Sunshine,
+            un RPG au tour par tour pensé pour Unity. Nous avons construit à trois
+            l'équilibrage : les courbes de progression des personnages, validées
+            mathématiquement pour que les écarts entre eux restent cohérents,
+            plutôt que réglées à l'instinct. De mon côté, j'ai défini l'apparence
+            des personnages, et nous avons construit ensemble le début de
+            l'histoire et validé la map. La suite pour moi : la mise en place des
+            mouvements d'attaque.
+          </p>
+        </div>
 
         <ul className="mt-4 flex flex-wrap gap-2">
           {['Game Design', 'Équilibrage', 'Personnages', 'Narration', 'Unity (à venir)'].map(
