@@ -37,11 +37,13 @@ function Contact() {
     setStatus('sending')
 
     try {
-      await fetch('/', {
+      const response = await fetch('/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: encodeForNetlify({ 'form-name': 'contact', ...formData }),
       })
+      // fetch ne lève pas d'erreur sur un 404 ou 405 (cas d'un hébergeur sans Netlify Forms)
+      if (!response.ok) throw new Error(`Envoi refusé (${response.status})`)
       setStatus('success')
       setFormData({ name: '', email: '', message: '' })
     } catch {
