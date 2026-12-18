@@ -67,7 +67,7 @@ function Hero() {
           href="#contact"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          className="rounded-lg border border-primary px-6 py-3 text-primary"
+          className="rounded-lg border border-primary px-6 py-3 text-primary-strong"
         >
           Me contacter
         </motion.a>
