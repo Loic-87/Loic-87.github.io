@@ -127,7 +127,7 @@ export const projects = [
     stack: ['Spécifications techniques', 'Kanban'],
     blurb: 'Spécifications techniques et Kanban pour une application fictive, sans code sur ce projet.',
     image: menuMakerImage,
-    imageAlt: 'Tableau Kanban Notion du projet Menu Maker : 30 tâches réparties en quatre colonnes, À faire, En cours, À tester et Terminé',
+    imageAlt: 'Tableau Kanban Notion de Menu Maker : 30 tâches en quatre colonnes, de À faire à Terminé',
     repo: null,
     noRepoReason: 'Pas de code sur ce projet',
     contexte:

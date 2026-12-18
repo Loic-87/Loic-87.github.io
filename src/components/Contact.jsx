@@ -68,7 +68,7 @@ function Contact() {
         className="flex flex-col gap-5"
       >
         <input type="hidden" name="form-name" value="contact" />
-        <input type="text" name="bot-field" className="hidden" tabIndex={-1} autoComplete="off" />
+        <input type="text" name="bot-field" aria-label="Ne pas remplir (anti-spam)" className="hidden" tabIndex={-1} autoComplete="off" />
 
         <div className="flex flex-col gap-1.5">
           <label htmlFor="name" className="font-mono text-xs tracking-wider text-primary-strong uppercase">
