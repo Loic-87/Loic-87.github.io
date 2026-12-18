@@ -1,3 +1,4 @@
+import menuMakerImage from '../assets/projects/menu-maker.jpg'
 import bookiImage from '../assets/projects/booki.jpg'
 import sophieBluelImage from '../assets/projects/sophie-bluel.jpg'
 import ninaCarducciImage from '../assets/projects/nina-carducci.jpg'
@@ -125,6 +126,8 @@ export const projects = [
     category: 'Formation',
     stack: ['Spécifications techniques', 'Kanban'],
     blurb: 'Spécifications techniques et Kanban pour une application fictive, sans code sur ce projet.',
+    image: menuMakerImage,
+    imageAlt: 'Tableau Kanban Notion du projet Menu Maker : 30 tâches réparties en quatre colonnes, À faire, En cours, À tester et Terminé',
     repo: null,
     noRepoReason: 'Pas de code sur ce projet',
     contexte:
@@ -136,7 +139,7 @@ export const projects = [
     competences:
       'Analyse fonctionnelle (transformer un "quoi" utilisateur en "comment" technique), rédaction de documentation technique argumentée, découpage d’un projet en tâches estimables, veille technologique structurée, communication orientée non-développeur.',
     resultats:
-      "Un document de spécifications techniques finalisé, un Kanban d'une vingtaine de tâches détaillées, et un support de présentation prêt pour la restitution client.",
+      "Un document de spécifications techniques finalisé, un Kanban de 30 tâches détaillées, et un support de présentation prêt pour la restitution client.",
     perspectives:
       "Mettre ce travail de conception à l'épreuve en développant réellement une partie du Menu Maker.",
   },
